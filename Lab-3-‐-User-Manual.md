@@ -57,6 +57,8 @@ Traffic Tamer addresses these challenges by enabling users to search for traffic
 
 - *7 Common Web Security Threats for an Enterprise.* Fortinet. Retrieved June 26, 2024, from [https://www.fortinet.com/resources/cyberglossary/web-security-threats](https://www.fortinet.com/resources/cyberglossary/web-security-threats)
 
+- Team Pearl. (2024, October 7). Lab 1 – Traffic Tamer Description. Retreived November 8, 2024 from (https://cs-ereyn008.github.io/CS410-411-
+Pearl/Labs.html)
 
 ---
 
