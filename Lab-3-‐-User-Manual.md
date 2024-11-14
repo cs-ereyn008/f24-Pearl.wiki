@@ -65,6 +65,7 @@ Pearl/Labs.html)
 ## Glossary and Definitions
 
 - **Apache**: An open-source web server software commonly used to serve web content across the internet.
+- **API (Application Programming Interface):A set of rules & protocols allowing applications to communicate with one another, enabling the ability to gather traffic law data from government websites.
 - **Artificial Intelligence (AI)**: The simulation of human intelligence processes by machines, especially computer systems, which enables them to learn from data, recognize patterns, and make decisions.
 - **Bookmark**: A feature that allows users to save specific traffic laws or pages for quick access in the future.
 - **CSS (Cascading Style Sheets)**: A stylesheet language used for describing the presentation of a document written in HTML or XML, defining the look and layout of a webpage.
@@ -101,7 +102,8 @@ Pearl/Labs.html)
 - **Simplification Process**: Overview on simplifying complex legal jargon in search results via a “Simplify” button.
 - **Bookmarking Process**: Instructions on saving specific laws for future reference.
 
-...
+### Data Flow
+- **API Integration**: Web scraping APIs collect data from various government websites and integrate with Traffic Tamer's database to keep the application up to date.
 
 ### Managing Searches
 - **Search History Process**: Guide for accessing, viewing, and clearing past searches, available from the user’s dashboard.
