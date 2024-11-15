@@ -1,4 +1,4 @@
-**Authors:** Emily Reyna
+**Authors:** Emily Reyna, Alexis Jones
 
 # Lab 3 – Traffic Tamer User Manual
 
