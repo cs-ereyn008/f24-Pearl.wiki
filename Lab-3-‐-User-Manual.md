@@ -179,8 +179,8 @@ Pearl/Labs.html)
 ### Performance
 - Traffic law searches and account-related actions are optimized for a response time under 5 seconds.
 
-Scalability
-The system uses Docker containers to scale dynamically with increased user traffic.
+### Scalability
+- The system uses Docker containers to scale dynamically with increased user traffic.
 
 ### Maintainability
 - Monthly performance reviews and code refactoring ensure long-term maintainability.
