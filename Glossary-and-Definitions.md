@@ -1,0 +1,25 @@
+## Glossary and Definitions
+
+- **Apache**: An open-source web server software commonly used to serve web content across the internet.
+- **API (Application Programming Interface)**:A set of rules & protocols allowing applications to communicate with one another, enabling the ability to gather traffic law data from government websites.
+- **Artificial Intelligence (AI)**: The simulation of human intelligence processes by machines, especially computer systems, which enables them to learn from data, recognize patterns, and make decisions.
+- **Bookmark**: A feature that allows users to save specific traffic laws or pages for quick access in the future.
+- **CSS (Cascading Style Sheets)**: A stylesheet language used for describing the presentation of a document written in HTML or XML, defining the look and layout of a webpage.
+- **Docker**: A platform for developing, shipping, and running applications in containers.
+- **Driver Improvement Class**: A class designed to educate drivers on safe driving practices and traffic laws, often as a requirement after certain traffic violations.
+- **HTML (HyperText Markup Language)**: The standard markup language used to create webpages.
+- **JavaScript**: A programming language that enables interactive web features and is essential for building dynamic webpages.
+- **Jurisdiction**: The official power or authority within a specific geographic area under which certain traffic laws are enforced.
+- **Law Lookup Tool**: A feature of Traffic Tamer that enables users to search for specific traffic laws based on location.
+- **Linux**: An open-source operating system widely used for servers, desktops, and mobile devices.
+- **Machine Learning**: A branch of AI that allows systems to learn and improve from experience without explicit programming.
+- **MySQL**: An open-source relational database management system.
+- **Node.js**: A JavaScript runtime that allows server-side code execution.
+- **Prototype**: An initial model built to test and validate functionality.
+- **React**: A JavaScript library used for building user interfaces.
+- **SQLite**: A lightweight SQL database engine.
+- **State Court**: A court with authority over cases within a specific U.S. state.
+- **Traffic Law**: Rules governing vehicle operations on roads.
+- **Traffic Violation**: An offense committed while operating a vehicle against traffic laws.
+- **User Interface (UI)**: The part of Traffic Tamer that users interact with directly.
+- **Web Application**: Software accessed via a web browser.
