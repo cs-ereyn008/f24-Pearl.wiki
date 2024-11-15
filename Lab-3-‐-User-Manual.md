@@ -135,21 +135,21 @@ Pearl/Labs.html)
 ### Role and Permission Management
 - **Custom Role Creation**: Create custom roles with tailored permissions based on organizational needs.
 - **Auditing Role Assignments**: Review and update user roles periodically to ensure appropriate access.
-Security Oversight
-Reviewing Security Logs: Admins can analyze security logs for unauthorized access attempts or potential vulnerabilities.
-Implementing Password Resets: Reset passwords for users experiencing issues or security breaches.
-Configuring Access Policies: Set restrictions based on IP addresses, time of access, or geographic location to enhance security.
-Feature Management
-Enabling/Disabling Features: Admins can activate or deactivate specific features (e.g., simplified legal explanations or bookmarking) based on user feedback or system needs.
-Testing New Features: Admins test new or experimental features before they are rolled out to all users.
-Beta User Management: Assign users to beta test groups for new updates.
-Compliance Management
-Auditing Data Practices: Ensure that the platform adheres to data protection laws like GDPR, CCPA, or HIPAA (if applicable).
-Maintaining Records: Keep logs and records of legal updates, user feedback, and administrative actions for compliance purposes.
-Handling Legal Requests: Admins process and respond to legal data requests, such as subpoenas for user data.
-Workflow Automation
-Creating Automation Rules: Admins can define workflows, such as automated responses to common feedback or escalating flagged errors.
-Managing Scheduled Tasks: Admins schedule periodic tasks, such as database updates or system cleanups.
+### Security Oversight
+- **Reviewing Security Logs**: Admins can analyze security logs for unauthorized access attempts or potential vulnerabilities.
+- **Implementing Password Resets**: Reset passwords for users experiencing issues or security breaches.
+- **Configuring Access Policies**: Set restrictions based on IP addresses, time of access, or geographic location to enhance security.
+### Feature Management
+- **Enabling/Disabling Features**: Admins can activate or deactivate specific features (e.g., simplified legal explanations or bookmarking) based on user feedback or system needs.
+- **Testing New Features**: Admins test new or experimental features before they are rolled out to all users.
+- **Beta User Management**: Assign users to beta test groups for new updates.
+### Compliance Management
+- **Auditing Data Practices**: Ensure that the platform adheres to data protection laws like GDPR, CCPA, or HIPAA (if applicable).
+- **Maintaining Records**: Keep logs and records of legal updates, user feedback, and administrative actions for compliance purposes.
+- **Handling Legal Requests**: Admins process and respond to legal data requests, such as subpoenas for user data.
+### Workflow Automation
+- **Creating Automation Rules**: Admins can define workflows, such as automated responses to common feedback or escalating flagged errors.
+- **Managing Scheduled Tasks**: Admins schedule periodic tasks, such as database updates or system cleanups.
 
 
 ---
