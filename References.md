@@ -1,5 +1,3 @@
-## References
-
 - Aghayari, H., Kalankesh, L. R., Sadeghi-Bazargani, H., & Feizi-Derakhshi, M.-R. (2021, August 2). *Mobile applications for Road Traffic Health and safety in the mirror of the Haddon’s Matrix - BMC Medical Informatics and decision making*. BioMed Central. Retrieved June 11, 2024, from [https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01578-8](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01578-8)
 
 - *Online legal services and legal advice.* LegalShield. (2024, June 6). Retrieved June 11, 2024, from [https://www.legalshield.com/](https://www.legalshield.com/)
