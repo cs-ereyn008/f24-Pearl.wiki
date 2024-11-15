@@ -1,5 +1,3 @@
-## Glossary and Definitions
-
 - **Apache**: An open-source web server software commonly used to serve web content across the internet.
 - **API (Application Programming Interface)**:A set of rules & protocols allowing applications to communicate with one another, enabling the ability to gather traffic law data from government websites.
 - **Artificial Intelligence (AI)**: The simulation of human intelligence processes by machines, especially computer systems, which enables them to learn from data, recognize patterns, and make decisions.
