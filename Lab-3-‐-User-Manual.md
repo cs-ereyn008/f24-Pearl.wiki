@@ -170,19 +170,21 @@ Pearl/Labs.html)
 - **Reviewing User Feedback**: Steps to filter feedback by category, rating, or date, with insights into recurring issues.
 - **Monitoring System Logs**: Instructions for accessing and exporting data for performance reviews through system logs.
 
-Security
-User data is encrypted using AES-256 to ensure privacy and integrity.
-Passwords are hashed with a secure algorithm.
+## System Attributes
 
-Performance
-Traffic law searches and account-related actions are optimized for a response time under 5 seconds.
+### Security
+- User data is encrypted using AES-256 to ensure privacy and integrity.
+- Passwords are hashed with a secure algorithm.
+
+### Performance
+- Traffic law searches and account-related actions are optimized for a response time under 5 seconds.
 
 Scalability
 The system uses Docker containers to scale dynamically with increased user traffic.
 
-Maintainability
-Monthly performance reviews and code refactoring ensure long-term maintainability.
-Comprehensive documentation supports consistent updates and troubleshooting.
+### Maintainability
+- Monthly performance reviews and code refactoring ensure long-term maintainability.
+- Comprehensive documentation supports consistent updates and troubleshooting.
 
 ---
 
