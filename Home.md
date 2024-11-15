@@ -1,3 +1,5 @@
+**Authors:** Emily Reyna
+
 # Lab 3 – Traffic Tamer User Manual
 
 **Antonio Qerozi, Anthony Akintunde, Joshua Pablo, Emily Reyna, Gavin Clendenin, Caitlyn Edwards, Aaron Edwards, Alexis Jones**  
