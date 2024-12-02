@@ -5,7 +5,7 @@
 **Antonio Qerozi, Anthony Akintunde, Joshua Pablo, Emily Reyna, Gavin Clendenin, Caitlyn Edwards, Aaron Edwards, Alexis Jones**  
 **CS411W**  
 **Professor Thomas J. Kennedy**  
-**December 1, 2024**  
+**December 2, 2024**  
 **Lab 4 User Manual**
 
 ---
