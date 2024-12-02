@@ -1,12 +1,12 @@
 **Authors:** Emily Reyna, Alexis Jones
 
-# Lab 3 – Traffic Tamer User Manual
+# Lab 4 – Traffic Tamer User Manual
 
 **Antonio Qerozi, Anthony Akintunde, Joshua Pablo, Emily Reyna, Gavin Clendenin, Caitlyn Edwards, Aaron Edwards, Alexis Jones**  
 **CS411W**  
 **Professor Thomas J. Kennedy**  
-**November 15, 2024**  
-**Lab 3 Version 1**
+**December 1, 2024**  
+**Lab 4 User Manual**
 
 ---
 
